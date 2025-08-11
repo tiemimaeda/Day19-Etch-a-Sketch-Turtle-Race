@@ -9,7 +9,7 @@ This repository contains **Day 19** code of the [100 Days of Code: The Complete 
 - Object stated and Instances
 
 ### Etch a Skectch
-We created a turtle that will allow you to press the W key to go forwards, the S key to go backwards,the A key to go counter clockwise or leftwards and the D key to go right or clockwise.
+We created a turtle that will allow you to press the W key to go forwards, the S key to go backwards, the A key to go counter clockwise or leftwards and the D key to go right or clockwise.
 When you press the C key,it clears all your drawings and put the turtle back in the center.
 
 ![etch a sketch](etch_a_sketch.gif)
