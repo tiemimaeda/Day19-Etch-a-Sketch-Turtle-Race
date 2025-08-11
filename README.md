@@ -9,23 +9,12 @@ This repository contains **Day 19** code of the [100 Days of Code: The Complete 
 - Object stated and Instances
 
 ### Etch a Skectch
-The challange was to give the user the power to draw using the keyboard
+We created a turtle that will allow you to press the W key to go forwards, the S key to go backwards,the A key to go counter clockwise or leftwards and the D key to go right or clockwise.
+When you press the C key,it clears all your drawings and put the turtle back in the center.
 
-![shape](img/shape.gif)
+![etch a sketch](etch_a_sketch.gif)
 
-### Random walk
-This challenge was basically to make the turtle go on random movements North, East, South, or West, each time it progresses by the same distance and with random colors.
+### Turtle Race
+In the beginning, there's a little popup that will ask us to bet who will win the race and you choose a color. We have all of our turtles lined up in the starting position and they will start making random steps towards the right edge of the screen.
 
-![walk](img/walk.gif)
-
-### Spirograph
-In this challenge we made a spirograph. We need the turtle to draw a number of circles each with a radius of a hundred in distance.
-
-![spirograph](img/spirograph.gif)
-
-
-## 👩‍🎨 The Hirst Painting 
-The final project was to draw a canva with dots in different colors.
-We needed to use the colorgram package to pick the colors from an image and then draw the dots with the color pallete we got.
-
-![Demo](img/hirst_painting.gif)
+![turtle race](turtle_race.gif)
